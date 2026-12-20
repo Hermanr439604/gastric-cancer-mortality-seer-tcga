@@ -1,0 +1,6 @@
+"outer_fold","training_n","training_deaths_by_1095","held_n","held_deaths_by_1095","held_early_censor","inner_folds","candidates_per_partition"
+1,9313,3785,2326,945,46,5,101
+2,9304,3782,2335,948,49,5,101
+3,9312,3784,2327,946,45,5,101
+4,9314,3785,2325,945,46,5,101
+5,9313,3784,2326,946,45,5,101

@@ -1,0 +1,24 @@
+{
+  "temporal": {
+    "n": 942,
+    "max_point_estimate_difference": 4.996e-16,
+    "gbm_brier": 0.1938,
+    "cox_brier": 0.1949,
+    "gbm_minus_cox": -0.0011,
+    "death_by_1095": 347,
+    "earlier_censoring": 37,
+    "at_risk_before_horizon": 558
+  },
+  "tcga": {
+    "n": 107,
+    "max_point_estimate_difference": 4.4409e-16,
+    "gbm_brier": 0.2476,
+    "cox_brier": 0.2432,
+    "gbm_minus_cox": 0.0044,
+    "death_by_1095": 38,
+    "earlier_censoring": 60,
+    "at_risk_before_horizon": 10
+  },
+  "bootstrap": "Original paired-bootstrap intervals retained; no bootstrap rerun in this reporting revision.",
+  "new_model_fits": 0
+}

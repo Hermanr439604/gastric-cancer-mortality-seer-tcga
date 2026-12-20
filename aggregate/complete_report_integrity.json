@@ -1,0 +1,12 @@
+{
+  "bytes": 35465045,
+  "sha256": "9ee5c9cd65f76ba97a864a7465ab969b6e70c28a7860129434daa9a915294507",
+  "verified_source_prefix_bytes": 23826213,
+  "reports_all": 9523,
+  "identified_cases": 9523,
+  "tcga_STAD_case_reports": 359,
+  "curated_cases": 295,
+  "curated_candidate_cases": 212,
+  "curated_candidates_with_reports": 168,
+  "review_candidates": 120
+}

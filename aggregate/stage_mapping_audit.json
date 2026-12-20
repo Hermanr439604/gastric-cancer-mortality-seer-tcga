@@ -1,0 +1,12 @@
+{
+  "matched_model_records": 12581,
+  "development_n": 11639,
+  "temporal_n": 942,
+  "exact_record_match": true,
+  "combined_prefix_counts": {
+    "T_p": 1669,
+    "N_c": 449,
+    "T_c": 432,
+    "N_p": 1652
+  }
+}

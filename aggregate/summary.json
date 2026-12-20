@@ -1,0 +1,43 @@
+{
+  "winner": "GBM",
+  "n_dev": 11639,
+  "n_validation": 942,
+  "dev_status": {
+    "death": 4730,
+    "early_censor": 231,
+    "known_alive": 6678
+  },
+  "validation_status": {
+    "death": 347,
+    "early_censor": 37,
+    "known_alive": 558
+  },
+  "eligible": 101,
+  "pairs": 3030,
+  "fit_errors": 0,
+  "all_split_success": 101,
+  "final_retries": [],
+  "selected_oof": [
+    0.2422,
+    0.1962,
+    0.1901,
+    0.1901,
+    0.5,
+    0.755,
+    0.7738,
+    0.7711,
+    0.4116,
+    0.4168,
+    0.4141,
+    0.4156,
+    0.4116,
+    0,
+    -0.0061,
+    -0.0027,
+    0.0026,
+    0.004
+  ],
+  "shap_max_error": 1.1102e-16,
+  "shap_baseline": 0.4037,
+  "equivalence_groups": 52
+}

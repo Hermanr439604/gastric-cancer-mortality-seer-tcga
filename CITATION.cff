@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software snapshot and specify the commit used."
+type: software
+title: "Three-year mortality prediction from diagnosis in resected gastric adenocarcinoma: SEER temporal validation and exploratory TCGA evaluation — analysis code and aggregate results"
+version: "3.3.0"
+authors:
+  - family-names: Zhang
+    given-names: Hao
+  - family-names: Li
+    given-names: Tao

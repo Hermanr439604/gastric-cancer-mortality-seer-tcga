@@ -1,0 +1,31 @@
+{
+  "formula": "Surv(os, event) ~ ns(age, 3) + sex + T + N",
+  "centered_baseline_hazard": 0.2014,
+  "coefficients": {
+    "ns(age, 3)1": 0.599,
+    "ns(age, 3)2": 1.129,
+    "ns(age, 3)3": 1.5516,
+    "sexMale": 0.0812,
+    "TT2": 0.195,
+    "TT3": 0.6079,
+    "TT4": 1.015,
+    "NN1": 0.2648,
+    "NN2": 0.5184,
+    "NN3": 0.9722
+  },
+  "design_center": {
+    "ns(age, 3)1": 0.3338,
+    "ns(age, 3)2": 0.4031,
+    "ns(age, 3)3": -0.0995,
+    "sexMale": 0,
+    "TT2": 0,
+    "TT3": 0,
+    "TT4": 0,
+    "NN1": 0,
+    "NN2": 0,
+    "NN3": 0
+  },
+  "prediction_transform": "list(Surv(os, event), ns(age, knots = c(62, 74), Boundary.knots = c(18L,  90L), intercept = FALSE), sex, T, N)",
+  "age_definition": "Age in years at diagnosis; 90+ coded at 90",
+  "horizon_days": 1095
+}

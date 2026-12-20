@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174mm" height="80.642mm" viewBox="0 0 520 241" font-family="Arial, sans-serif" stroke-linejoin="round">
+<rect x="0.000" y="0.000" width="520.000" height="241.000" fill="#ffffff"/>
+<text x="8" y="15" fill="#142942" font-size="10.7" font-weight="700" text-anchor="start">a</text>
+<text x="22" y="15" fill="#142942" font-size="9.7" font-weight="700" text-anchor="start">Development   ·   Held-out folds</text>
+<text x="8" y="34" fill="#465e71" font-size="8.1" font-weight="700" text-anchor="start">Age / model</text>
+<text x="253" y="34" fill="#465e71" font-size="8.1" font-weight="700" text-anchor="end">Error (95% CI)</text>
+<rect x="8.000" y="40.000" width="245.000" height="13.000" fill="#edf6fc"/>
+<rect x="8.000" y="92.000" width="245.000" height="13.000" fill="#eff4f7"/>
+<rect x="8.000" y="144.000" width="245.000" height="13.000" fill="#eee8f8"/>
+<path d="M62.000 52.000 L62.000 196.000 " fill="none" stroke="#d8e2ea" stroke-width="0.46"/>
+<text x="62.0" y="207" fill="#465e71" font-size="8" font-weight="400" text-anchor="middle">−15</text>
+<path d="M76.714 52.000 L76.714 196.000 " fill="none" stroke="#d8e2ea" stroke-width="0.46"/>
+<text x="76.71428571428571" y="207" fill="#465e71" font-size="8" font-weight="400" text-anchor="middle">−10</text>
+<path d="M106.143 52.000 L106.143 196.000 " fill="none" stroke="#465e71" stroke-width="0.7" stroke-dasharray="2.4 2"/>
+<text x="106.14285714285714" y="207" fill="#465e71" font-size="8" font-weight="400" text-anchor="middle">0</text>
+<path d="M135.571 52.000 L135.571 196.000 " fill="none" stroke="#d8e2ea" stroke-width="0.46"/>
+<text x="135.57142857142856" y="207" fill="#465e71" font-size="8" font-weight="400" text-anchor="middle">10</text>
+<path d="M165.000 52.000 L165.000 196.000 " fill="none" stroke="#d8e2ea" stroke-width="0.46"/>
+<text x="165.0" y="207" fill="#465e71" font-size="8" font-weight="400" text-anchor="middle">20</text>
+<path d="M62.000 196.000 L165.000 196.000 " fill="none" stroke="#8da4b6" stroke-width="0.7"/>
+<rect x="8.000" y="40.000" width="245.000" height="13.000" fill="#edf6fc"/>
+<text x="10" y="49.8" fill="#142942" font-size="8.2" font-weight="700" text-anchor="start">&lt;65 years     n = 4,529</text>
+<text x="9" y="63" fill="#95550e" font-size="8" font-weight="700" text-anchor="start">T/N Cox</text>
+<path d="M124.511 60.000 L131.965 60.000 " fill="none" stroke="#95550e" stroke-width="1.15"/>
+<path d="M124.511 56.900 L124.511 63.100 " fill="none" stroke="#95550e" stroke-width="0.95"/>
+<path d="M131.965 56.900 L131.965 63.100 " fill="none" stroke="#95550e" stroke-width="0.95"/>
+<path d="M128.359 57.375 L130.942 62.100 L125.776 62.100 Z" fill="#95550e" stroke="#95550e" stroke-width="0.9"/>
+<text x="253" y="63" fill="#95550e" font-size="7.9" font-weight="400" text-anchor="end">+7.5 (6.2 to 8.8)</text>
+<text x="9" y="75" fill="#304d78" font-size="8" font-weight="700" text-anchor="start">Cox</text>
+<path d="M94.686 72.000 L102.321 72.000 " fill="none" stroke="#304d78" stroke-width="1.15"/>
+<path d="M94.686 68.900 L94.686 75.100 " fill="none" stroke="#304d78" stroke-width="0.95"/>
+<path d="M102.321 68.900 L102.321 75.100 " fill="none" stroke="#304d78" stroke-width="0.95"/>
+<path d="M96.485 69.900 L100.685 69.900 L100.685 74.100 L96.485 74.100 Z" fill="#304d78" stroke="#304d78" stroke-width="0.9"/>
+<text x="253" y="75" fill="#304d78" font-size="7.9" font-weight="400" text-anchor="end">−2.6 (−3.9 to −1.3)</text>
+<text x="9" y="87" fill="#007e74" font-size="8" font-weight="700" text-anchor="start">GBM</text>
+<path d="M94.946 84.000 L102.528 84.000 " fill="none" stroke="#007e74" stroke-width="1.15"/>
+<path d="M94.946 80.900 L94.946 87.100 " fill="none" stroke="#007e74" stroke-width="0.95"/>
+<path d="M102.528 80.900 L102.528 87.100 " fill="none" stroke="#007e74" stroke-width="0.95"/>
+<circle cx="98.814" cy="84.000" r="2.1" stroke="#007e74" stroke-width=".95" fill="#007e74"/>
+<text x="253" y="87" fill="#007e74" font-size="7.9" font-weight="400" text-anchor="end">−2.5 (−3.8 to −1.2)</text>
+<rect x="8.000" y="92.000" width="245.000" height="13.000" fill="#eff4f7"/>
+<text x="10" y="101.8" fill="#142942" font-size="8.2" font-weight="700" text-anchor="start">65–74 years     n = 3,398</text>
+<text x="9" y="115" fill="#95550e" font-size="8" font-weight="700" text-anchor="start">T/N Cox</text>
+<path d="M109.360 112.000 L118.092 112.000 " fill="none" stroke="#95550e" stroke-width="1.15"/>
+<path d="M109.360 108.900 L109.360 115.100 " fill="none" stroke="#95550e" stroke-width="0.95"/>
+<path d="M118.092 108.900 L118.092 115.100 " fill="none" stroke="#95550e" stroke-width="0.95"/>
+<path d="M113.779 109.375 L116.362 114.100 L111.196 114.100 Z" fill="#95550e" stroke="#95550e" stroke-width="0.9"/>
+<text x="253" y="115" fill="#95550e" font-size="7.9" font-weight="400" text-anchor="end">+2.6 (1.1 to 4.1)</text>
+<text x="9" y="127" fill="#304d78" font-size="8" font-weight="700" text-anchor="start">Cox</text>
+<path d="M104.092 124.000 L112.809 124.000 " fill="none" stroke="#304d78" stroke-width="1.15"/>
+<path d="M104.092 120.900 L104.092 127.100 " fill="none" stroke="#304d78" stroke-width="0.95"/>
+<path d="M112.809 120.900 L112.809 127.100 " fill="none" stroke="#304d78" stroke-width="0.95"/>
+<path d="M106.456 121.900 L110.656 121.900 L110.656 126.100 L106.456 126.100 Z" fill="#304d78" stroke="#304d78" stroke-width="0.9"/>
+<text x="253" y="127" fill="#304d78" font-size="7.9" font-weight="400" text-anchor="end">+0.8 (−0.7 to 2.3)</text>
+<text x="9" y="139" fill="#007e74" font-size="8" font-weight="700" text-anchor="start">GBM</text>
+<path d="M101.776 136.000 L110.453 136.000 " fill="none" stroke="#007e74" stroke-width="1.15"/>
+<path d="M101.776 132.900 L101.776 139.100 " fill="none" stroke="#007e74" stroke-width="0.95"/>
+<path d="M110.453 132.900 L110.453 139.100 " fill="none" stroke="#007e74" stroke-width="0.95"/>
+<circle cx="106.228" cy="136.000" r="2.1" stroke="#007e74" stroke-width=".95" fill="#007e74"/>
+<text x="253" y="139" fill="#007e74" font-size="7.9" font-weight="400" text-anchor="end">+0.0 (−1.5 to 1.5)</text>
+<rect x="8.000" y="144.000" width="245.000" height="13.000" fill="#eee8f8"/>
+<text x="10" y="153.8" fill="#142942" font-size="8.2" font-weight="700" text-anchor="start">≥75 years     n = 3,712</text>
+<text x="9" y="167" fill="#95550e" font-size="8" font-weight="700" text-anchor="start">T/N Cox</text>
+<path d="M73.000 164.000 L81.342 164.000 " fill="none" stroke="#95550e" stroke-width="1.15"/>
+<path d="M73.000 160.900 L73.000 167.100 " fill="none" stroke="#95550e" stroke-width="0.95"/>
+<path d="M81.342 160.900 L81.342 167.100 " fill="none" stroke="#95550e" stroke-width="0.95"/>
+<path d="M76.981 161.375 L79.564 166.100 L74.398 166.100 Z" fill="#95550e" stroke="#95550e" stroke-width="0.9"/>
+<text x="253" y="167" fill="#95550e" font-size="7.9" font-weight="400" text-anchor="end">−9.9 (−11.3 to −8.4)</text>
+<text x="9" y="179" fill="#304d78" font-size="8" font-weight="700" text-anchor="start">Cox</text>
+<path d="M111.703 176.000 L119.849 176.000 " fill="none" stroke="#304d78" stroke-width="1.15"/>
+<path d="M111.703 172.900 L111.703 179.100 " fill="none" stroke="#304d78" stroke-width="0.95"/>
+<path d="M119.849 172.900 L119.849 179.100 " fill="none" stroke="#304d78" stroke-width="0.95"/>
+<path d="M113.484 173.900 L117.684 173.900 L117.684 178.100 L113.484 178.100 Z" fill="#304d78" stroke="#304d78" stroke-width="0.9"/>
+<text x="253" y="179" fill="#304d78" font-size="7.9" font-weight="400" text-anchor="end">+3.2 (1.9 to 4.7)</text>
+<text x="9" y="191" fill="#007e74" font-size="8" font-weight="700" text-anchor="start">GBM</text>
+<path d="M114.831 188.000 L123.002 188.000 " fill="none" stroke="#007e74" stroke-width="1.15"/>
+<path d="M114.831 184.900 L114.831 191.100 " fill="none" stroke="#007e74" stroke-width="0.95"/>
+<path d="M123.002 184.900 L123.002 191.100 " fill="none" stroke="#007e74" stroke-width="0.95"/>
+<circle cx="118.786" cy="188.000" r="2.1" stroke="#007e74" stroke-width=".95" fill="#007e74"/>
+<text x="253" y="191" fill="#007e74" font-size="7.9" font-weight="400" text-anchor="end">+4.3 (3.0 to 5.7)</text>
+<text x="266" y="15" fill="#142942" font-size="10.7" font-weight="700" text-anchor="start">b</text>
+<text x="280" y="15" fill="#142942" font-size="9.7" font-weight="700" text-anchor="start">Temporal validation   ·   2020</text>
+<text x="266" y="34" fill="#465e71" font-size="8.1" font-weight="700" text-anchor="start">Age / model</text>
+<text x="511" y="34" fill="#465e71" font-size="8.1" font-weight="700" text-anchor="end">Error (95% CI)</text>
+<rect x="266.000" y="40.000" width="245.000" height="13.000" fill="#edf6fc"/>
+<rect x="266.000" y="92.000" width="245.000" height="13.000" fill="#eff4f7"/>
+<rect x="266.000" y="144.000" width="245.000" height="13.000" fill="#eee8f8"/>
+<path d="M320.000 52.000 L320.000 196.000 " fill="none" stroke="#d8e2ea" stroke-width="0.46"/>
+<text x="320.0" y="207" fill="#465e71" font-size="8" font-weight="400" text-anchor="middle">−15</text>
+<path d="M334.714 52.000 L334.714 196.000 " fill="none" stroke="#d8e2ea" stroke-width="0.46"/>
+<text x="334.7142857142857" y="207" fill="#465e71" font-size="8" font-weight="400" text-anchor="middle">−10</text>
+<path d="M364.143 52.000 L364.143 196.000 " fill="none" stroke="#465e71" stroke-width="0.7" stroke-dasharray="2.4 2"/>
+<text x="364.14285714285717" y="207" fill="#465e71" font-size="8" font-weight="400" text-anchor="middle">0</text>
+<path d="M393.571 52.000 L393.571 196.000 " fill="none" stroke="#d8e2ea" stroke-width="0.46"/>
+<text x="393.57142857142856" y="207" fill="#465e71" font-size="8" font-weight="400" text-anchor="middle">10</text>
+<path d="M423.000 52.000 L423.000 196.000 " fill="none" stroke="#d8e2ea" stroke-width="0.46"/>
+<text x="423.0" y="207" fill="#465e71" font-size="8" font-weight="400" text-anchor="middle">20</text>
+<path d="M320.000 196.000 L423.000 196.000 " fill="none" stroke="#8da4b6" stroke-width="0.7"/>
+<rect x="266.000" y="40.000" width="245.000" height="13.000" fill="#edf6fc"/>
+<text x="268" y="49.8" fill="#142942" font-size="8.2" font-weight="700" text-anchor="start">&lt;65 years     n = 397</text>
+<text x="267" y="63" fill="#95550e" font-size="8" font-weight="700" text-anchor="start">T/N Cox</text>
+<path d="M370.253 60.000 L395.100 60.000 " fill="none" stroke="#95550e" stroke-width="1.15"/>
+<path d="M370.253 56.900 L370.253 63.100 " fill="none" stroke="#95550e" stroke-width="0.95"/>
+<path d="M395.100 56.900 L395.100 63.100 " fill="none" stroke="#95550e" stroke-width="0.95"/>
+<path d="M382.973 57.375 L385.556 62.100 L380.390 62.100 Z" fill="#95550e" stroke="#95550e" stroke-width="0.9"/>
+<text x="511" y="63" fill="#95550e" font-size="7.9" font-weight="400" text-anchor="end">+6.4 (2.1 to 10.5)</text>
+<text x="267" y="75" fill="#304d78" font-size="8" font-weight="700" text-anchor="start">Cox</text>
+<path d="M339.422 72.000 L364.659 72.000 " fill="none" stroke="#304d78" stroke-width="1.15"/>
+<path d="M339.422 68.900 L339.422 75.100 " fill="none" stroke="#304d78" stroke-width="0.95"/>
+<path d="M364.659 68.900 L364.659 75.100 " fill="none" stroke="#304d78" stroke-width="0.95"/>
+<path d="M350.167 69.900 L354.367 69.900 L354.367 74.100 L350.167 74.100 Z" fill="#304d78" stroke="#304d78" stroke-width="0.9"/>
+<text x="511" y="75" fill="#304d78" font-size="7.9" font-weight="400" text-anchor="end">−4.0 (−8.4 to 0.2)</text>
+<text x="267" y="87" fill="#007e74" font-size="8" font-weight="700" text-anchor="start">GBM</text>
+<path d="M340.040 84.000 L364.767 84.000 " fill="none" stroke="#007e74" stroke-width="1.15"/>
+<path d="M340.040 80.900 L340.040 87.100 " fill="none" stroke="#007e74" stroke-width="0.95"/>
+<path d="M364.767 80.900 L364.767 87.100 " fill="none" stroke="#007e74" stroke-width="0.95"/>
+<circle cx="352.745" cy="84.000" r="2.1" stroke="#007e74" stroke-width=".95" fill="#007e74"/>
+<text x="511" y="87" fill="#007e74" font-size="7.9" font-weight="400" text-anchor="end">−3.9 (−8.2 to 0.2)</text>
+<rect x="266.000" y="92.000" width="245.000" height="13.000" fill="#eff4f7"/>
+<text x="268" y="101.8" fill="#142942" font-size="8.2" font-weight="700" text-anchor="start">65–74 years     n = 263</text>
+<text x="267" y="115" fill="#95550e" font-size="8" font-weight="700" text-anchor="start">T/N Cox</text>
+<path d="M359.139 112.000 L390.266 112.000 " fill="none" stroke="#95550e" stroke-width="1.15"/>
+<path d="M359.139 108.900 L359.139 115.100 " fill="none" stroke="#95550e" stroke-width="0.95"/>
+<path d="M390.266 108.900 L390.266 115.100 " fill="none" stroke="#95550e" stroke-width="0.95"/>
+<path d="M374.302 109.375 L376.885 114.100 L371.719 114.100 Z" fill="#95550e" stroke="#95550e" stroke-width="0.9"/>
+<text x="511" y="115" fill="#95550e" font-size="7.9" font-weight="400" text-anchor="end">+3.5 (−1.7 to 8.9)</text>
+<text x="267" y="127" fill="#304d78" font-size="8" font-weight="700" text-anchor="start">Cox</text>
+<path d="M353.042 124.000 L384.393 124.000 " fill="none" stroke="#304d78" stroke-width="1.15"/>
+<path d="M353.042 120.900 L353.042 127.100 " fill="none" stroke="#304d78" stroke-width="0.95"/>
+<path d="M384.393 120.900 L384.393 127.100 " fill="none" stroke="#304d78" stroke-width="0.95"/>
+<path d="M366.213 121.900 L370.413 121.900 L370.413 126.100 L366.213 126.100 Z" fill="#304d78" stroke="#304d78" stroke-width="0.9"/>
+<text x="511" y="127" fill="#304d78" font-size="7.9" font-weight="400" text-anchor="end">+1.4 (−3.8 to 6.9)</text>
+<text x="267" y="139" fill="#007e74" font-size="8" font-weight="700" text-anchor="start">GBM</text>
+<path d="M350.623 136.000 L381.939 136.000 " fill="none" stroke="#007e74" stroke-width="1.15"/>
+<path d="M350.623 132.900 L350.623 139.100 " fill="none" stroke="#007e74" stroke-width="0.95"/>
+<path d="M381.939 132.900 L381.939 139.100 " fill="none" stroke="#007e74" stroke-width="0.95"/>
+<circle cx="365.845" cy="136.000" r="2.1" stroke="#007e74" stroke-width=".95" fill="#007e74"/>
+<text x="511" y="139" fill="#007e74" font-size="7.9" font-weight="400" text-anchor="end">+0.6 (−4.6 to 6.0)</text>
+<rect x="266.000" y="144.000" width="245.000" height="13.000" fill="#eee8f8"/>
+<text x="268" y="153.8" fill="#142942" font-size="8.2" font-weight="700" text-anchor="start">≥75 years     n = 282</text>
+<text x="267" y="167" fill="#95550e" font-size="8" font-weight="700" text-anchor="start">T/N Cox</text>
+<path d="M341.550 164.000 L373.745 164.000 " fill="none" stroke="#95550e" stroke-width="1.15"/>
+<path d="M341.550 160.900 L341.550 167.100 " fill="none" stroke="#95550e" stroke-width="0.95"/>
+<path d="M373.745 160.900 L373.745 167.100 " fill="none" stroke="#95550e" stroke-width="0.95"/>
+<path d="M357.894 161.375 L360.477 166.100 L355.311 166.100 Z" fill="#95550e" stroke="#95550e" stroke-width="0.9"/>
+<text x="511" y="167" fill="#95550e" font-size="7.9" font-weight="400" text-anchor="end">−2.1 (−7.7 to 3.3)</text>
+<text x="267" y="179" fill="#304d78" font-size="8" font-weight="700" text-anchor="start">Cox</text>
+<path d="M377.013 176.000 L409.236 176.000 " fill="none" stroke="#304d78" stroke-width="1.15"/>
+<path d="M377.013 172.900 L377.013 179.100 " fill="none" stroke="#304d78" stroke-width="0.95"/>
+<path d="M409.236 172.900 L409.236 179.100 " fill="none" stroke="#304d78" stroke-width="0.95"/>
+<path d="M391.629 173.900 L395.829 173.900 L395.829 178.100 L391.629 178.100 Z" fill="#304d78" stroke="#304d78" stroke-width="0.9"/>
+<text x="511" y="179" fill="#304d78" font-size="7.9" font-weight="400" text-anchor="end">+10.1 (4.4 to 15.3)</text>
+<text x="267" y="191" fill="#007e74" font-size="8" font-weight="700" text-anchor="start">GBM</text>
+<path d="M380.332 188.000 L412.392 188.000 " fill="none" stroke="#007e74" stroke-width="1.15"/>
+<path d="M380.332 184.900 L380.332 191.100 " fill="none" stroke="#007e74" stroke-width="0.95"/>
+<path d="M412.392 184.900 L412.392 191.100 " fill="none" stroke="#007e74" stroke-width="0.95"/>
+<circle cx="396.903" cy="188.000" r="2.1" stroke="#007e74" stroke-width=".95" fill="#007e74"/>
+<text x="511" y="191" fill="#007e74" font-size="7.9" font-weight="400" text-anchor="end">+11.1 (5.5 to 16.4)</text>
+<path d="M260.000 6.000 L260.000 209.000 " fill="none" stroke="#d8e2ea" stroke-width="0.62"/>
+<text x="260" y="224" fill="#142942" font-size="8.65" font-weight="700" text-anchor="middle">Predicted minus observed three-year mortality (percentage points)</text>
+<text x="260" y="237" fill="#465e71" font-size="8" font-weight="400" text-anchor="middle">Negative values indicate underprediction. Positive values indicate overprediction.</text>
+</svg>

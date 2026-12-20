@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174mm" height="90.681mm" viewBox="0 0 520 271" font-family="Arial, sans-serif" stroke-linejoin="round">
+<rect x="0.000" y="0.000" width="520.000" height="271.000" fill="#ffffff"/>
+<text x="8" y="15" fill="#142942" font-size="10.7" font-weight="700" text-anchor="start">a</text>
+<text x="22" y="15" fill="#142942" font-size="9.7" font-weight="700" text-anchor="start">Within-patient prediction gaps</text>
+<text x="278" y="15" fill="#142942" font-size="10.7" font-weight="700" text-anchor="start">b</text>
+<text x="292" y="15" fill="#142942" font-size="9.7" font-weight="700" text-anchor="start">Molecular subtypes within T/N</text>
+<text x="9" y="30" fill="#465e71" font-size="8.2" font-weight="400" text-anchor="start">SEER 2020  ·  942 patients</text>
+<text x="279" y="30" fill="#465e71" font-size="8.2" font-weight="400" text-anchor="start">TCGA-STAD  ·  107 tumours</text>
+<path d="M267.000 6.000 L267.000 262.000 " fill="none" stroke="#d8e2ea" stroke-width="0.62"/>
+<path d="M42.000 191.000 L245.000 191.000 " fill="none" stroke="#8da4b6" stroke-width="0.55"/>
+<text x="37.0" y="193.7" fill="#465e71" font-size="8" font-weight="400" text-anchor="end">0</text>
+<path d="M42.000 155.500 L245.000 155.500 " fill="none" stroke="#d8e2ea" stroke-width="0.55"/>
+<text x="37.0" y="158.2" fill="#465e71" font-size="8" font-weight="400" text-anchor="end">10</text>
+<path d="M42.000 120.000 L245.000 120.000 " fill="none" stroke="#d8e2ea" stroke-width="0.55"/>
+<text x="37.0" y="122.7" fill="#465e71" font-size="8" font-weight="400" text-anchor="end">20</text>
+<path d="M42.000 84.500 L245.000 84.500 " fill="none" stroke="#d8e2ea" stroke-width="0.55"/>
+<text x="37.0" y="87.2" fill="#465e71" font-size="8" font-weight="400" text-anchor="end">30</text>
+<path d="M42.000 49.000 L245.000 49.000 " fill="none" stroke="#d8e2ea" stroke-width="0.55"/>
+<text x="37.0" y="51.7" fill="#465e71" font-size="8" font-weight="400" text-anchor="end">40</text>
+<path d="M42.000 191.000 L42.000 49.000 " fill="none" stroke="#8da4b6" stroke-width="0.5"/>
+<text x="42.0" y="202.0" fill="#465e71" font-size="8" font-weight="400" text-anchor="middle">0</text>
+<path d="M92.750 191.000 L92.750 49.000 " fill="none" stroke="#d8e2ea" stroke-width="0.5"/>
+<text x="92.75" y="202.0" fill="#465e71" font-size="8" font-weight="400" text-anchor="middle">25</text>
+<path d="M143.500 191.000 L143.500 49.000 " fill="none" stroke="#d8e2ea" stroke-width="0.5"/>
+<text x="143.5" y="202.0" fill="#465e71" font-size="8" font-weight="400" text-anchor="middle">50</text>
+<path d="M194.250 191.000 L194.250 49.000 " fill="none" stroke="#d8e2ea" stroke-width="0.5"/>
+<text x="194.25" y="202.0" fill="#465e71" font-size="8" font-weight="400" text-anchor="middle">75</text>
+<path d="M245.000 191.000 L245.000 49.000 " fill="none" stroke="#d8e2ea" stroke-width="0.5"/>
+<text x="245.0" y="202.0" fill="#465e71" font-size="8" font-weight="400" text-anchor="middle">100</text>
+<text x="143.5" y="215.0" fill="#142942" font-size="8.3" font-weight="700" text-anchor="middle">Percentile of absolute difference</text>
+<text x="17.0" y="120.0" fill="#142942" font-size="8.3" font-weight="700" text-anchor="middle" transform="rotate(-90 17.0 120.0)">Absolute gap (pp)</text>
+<path d="M42.000 190.685 L44.030 190.511 L46.060 190.148 L48.090 189.193 L50.120 188.876 L52.150 187.819 L54.180 187.293 L56.210 186.789 L58.240 186.626 L60.270 184.986 L62.300 184.545 L64.330 184.230 L66.360 183.899 L68.390 182.777 L70.420 182.640 L72.450 182.251 L74.480 181.588 L76.510 181.482 L78.540 180.897 L80.570 180.238 L82.600 179.324 L84.630 178.764 L86.660 178.146 L88.690 177.881 L90.720 177.275 L92.750 176.476 L94.780 176.095 L96.810 175.180 L98.840 174.486 L100.870 174.063 L102.900 173.781 L104.930 173.333 L106.960 172.977 L108.990 172.396 L111.020 171.897 L113.050 170.709 L115.080 170.064 L117.110 169.779 L119.140 169.133 L121.170 168.818 L123.200 167.828 L125.230 167.324 L127.260 167.000 L129.290 166.311 L131.320 165.624 L133.350 165.292 L135.380 164.711 L137.410 164.228 L139.440 163.652 L141.470 163.280 L143.500 162.541 L145.530 162.415 L147.560 162.205 L149.590 161.472 L151.620 161.016 L153.650 160.575 L155.680 160.142 L157.710 159.555 L159.740 158.887 L161.770 158.260 L163.800 157.879 L165.830 157.243 L167.860 156.779 L169.890 156.355 L171.920 155.834 L173.950 154.819 L175.980 154.176 L178.010 153.800 L180.040 153.355 L182.070 152.546 L184.100 151.566 L186.130 150.878 L188.160 150.153 L190.190 149.464 L192.220 148.165 L194.250 147.493 L196.280 146.460 L198.310 146.096 L200.340 144.979 L202.370 143.099 L204.400 142.452 L206.430 141.438 L208.460 140.522 L210.490 138.627 L212.520 137.959 L214.550 137.106 L216.580 136.068 L218.610 135.469 L220.640 134.806 L222.670 133.054 L224.700 130.354 L226.730 128.178 L228.760 126.537 L230.790 125.053 L232.820 123.993 L234.850 119.874 L236.880 116.722 L238.910 104.119 L240.940 97.677 L242.970 88.064 L245.000 59.262 " fill="none" stroke="#6943af" stroke-width="1.75"/>
+<path d="M52.000 63.000 L67.000 63.000 " fill="none" stroke="#6943af" stroke-width="1.7"/>
+<text x="73" y="66" fill="#6943af" font-size="8.5" font-weight="700" text-anchor="start">Cox vs T/N Cox</text>
+<circle cx="143.500" cy="162.541" r="2.6" stroke="#6943af" stroke-width=".95" fill="#6943af"/>
+<text x="139.5" y="156.54137658836913" fill="#6943af" font-size="7.9" font-weight="700" text-anchor="end">8.02</text>
+<circle cx="224.700" cy="130.354" r="2.6" stroke="#6943af" stroke-width=".95" fill="#6943af"/>
+<text x="220.7" y="124.35389011746821" fill="#6943af" font-size="7.9" font-weight="700" text-anchor="end">17.08</text>
+<path d="M42.000 190.971 L44.030 190.875 L46.060 190.676 L48.090 190.591 L50.120 190.479 L52.150 190.251 L54.180 189.872 L56.210 189.678 L58.240 189.557 L60.270 189.472 L62.300 189.430 L64.330 189.230 L66.360 189.142 L68.390 188.953 L70.420 188.817 L72.450 188.681 L74.480 188.504 L76.510 188.197 L78.540 188.086 L80.570 187.955 L82.600 187.817 L84.630 187.758 L86.660 187.716 L88.690 187.569 L90.720 187.406 L92.750 187.285 L94.780 187.198 L96.810 186.997 L98.840 186.965 L100.870 186.919 L102.900 186.640 L104.930 186.546 L106.960 186.411 L108.990 186.322 L111.020 186.194 L113.050 186.094 L115.080 185.898 L117.110 185.817 L119.140 185.584 L121.170 185.409 L123.200 185.324 L125.230 185.213 L127.260 185.134 L129.290 185.059 L131.320 184.956 L133.350 184.946 L135.380 184.794 L137.410 184.727 L139.440 184.491 L141.470 184.352 L143.500 184.276 L145.530 184.124 L147.560 183.989 L149.590 183.873 L151.620 183.766 L153.650 183.563 L155.680 183.491 L157.710 183.350 L159.740 183.014 L161.770 182.841 L163.800 182.596 L165.830 182.374 L167.860 182.257 L169.890 182.059 L171.920 181.891 L173.950 181.823 L175.980 181.712 L178.010 181.460 L180.040 181.337 L182.070 180.971 L184.100 180.735 L186.130 180.614 L188.160 180.520 L190.190 180.316 L192.220 180.187 L194.250 179.992 L196.280 179.723 L198.310 179.506 L200.340 179.233 L202.370 178.942 L204.400 178.559 L206.430 177.961 L208.460 177.848 L210.490 177.611 L212.520 177.062 L214.550 176.751 L216.580 176.144 L218.610 175.216 L220.640 174.912 L222.670 174.677 L224.700 173.936 L226.730 173.543 L228.760 173.092 L230.790 172.520 L232.820 171.608 L234.850 170.583 L236.880 169.574 L238.910 167.587 L240.940 164.204 L242.970 160.899 L245.000 156.316 " fill="none" stroke="#007e74" stroke-width="1.75" stroke-dasharray="4 2"/>
+<path d="M52.000 78.000 L67.000 78.000 " fill="none" stroke="#007e74" stroke-width="1.7" stroke-dasharray="4 2"/>
+<text x="73" y="81" fill="#007e74" font-size="8.5" font-weight="700" text-anchor="start">GBM vs Cox</text>
+<path d="M140.900 181.676 L146.100 181.676 L146.100 186.876 L140.900 186.876 Z" fill="#007e74" stroke="#007e74" stroke-width="0.9"/>
+<text x="139.5" y="178.27563232336362" fill="#007e74" font-size="7.9" font-weight="700" text-anchor="end">1.89</text>
+<path d="M222.100 171.336 L227.300 171.336 L227.300 176.536 L222.100 176.536 Z" fill="#007e74" stroke="#007e74" stroke-width="0.9"/>
+<text x="220.7" y="167.93567786193026" fill="#007e74" font-size="7.9" font-weight="700" text-anchor="end">4.81</text>
+<text x="9" y="237" fill="#142942" font-size="8.3" font-weight="700" text-anchor="start">Gap ≥5 pp</text>
+<text x="86" y="236" fill="#6943af" font-size="8.1" font-weight="700" text-anchor="start">Cox vs T/N Cox</text>
+<text x="86" y="253" fill="#6943af" font-size="11" font-weight="700" text-anchor="start">68.5%</text>
+<text x="177" y="236" fill="#007e74" font-size="8.1" font-weight="700" text-anchor="start">GBM vs Cox</text>
+<text x="177" y="253" fill="#007e74" font-size="11" font-weight="700" text-anchor="start">8.6%</text>
+<text x="344" y="47" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">CIN</text>
+<text x="390" y="47" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">EBV</text>
+<text x="436" y="47" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">GS</text>
+<text x="482" y="47" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">MSI</text>
+<text x="315" y="61" fill="#142942" font-size="8.05" font-weight="700" text-anchor="end">T1 N0</text>
+<rect x="321.000" y="51.000" width="45.000" height="14.000" fill="#9bc1c4"/>
+<text x="343" y="61" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">3</text>
+<rect x="367.000" y="51.000" width="45.000" height="14.000" fill="#eff4f7"/>
+<text x="389" y="61" fill="#142942" font-size="8.15" font-weight="400" text-anchor="middle">0</text>
+<rect x="413.000" y="51.000" width="45.000" height="14.000" fill="#eff4f7"/>
+<text x="435" y="61" fill="#142942" font-size="8.15" font-weight="400" text-anchor="middle">0</text>
+<rect x="459.000" y="51.000" width="45.000" height="14.000" fill="#eff4f7"/>
+<text x="481" y="61" fill="#142942" font-size="8.15" font-weight="400" text-anchor="middle">0</text>
+<text x="315" y="76" fill="#142942" font-size="8.05" font-weight="700" text-anchor="end">T1 N1</text>
+<rect x="321.000" y="66.000" width="45.000" height="14.000" fill="#eff4f7"/>
+<text x="343" y="76" fill="#142942" font-size="8.15" font-weight="400" text-anchor="middle">0</text>
+<rect x="367.000" y="66.000" width="45.000" height="14.000" fill="#eff4f7"/>
+<text x="389" y="76" fill="#142942" font-size="8.15" font-weight="400" text-anchor="middle">0</text>
+<rect x="413.000" y="66.000" width="45.000" height="14.000" fill="#eff4f7"/>
+<text x="435" y="76" fill="#142942" font-size="8.15" font-weight="400" text-anchor="middle">0</text>
+<rect x="459.000" y="66.000" width="45.000" height="14.000" fill="#b5d3d4"/>
+<text x="481" y="76" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">2</text>
+<text x="315" y="91" fill="#142942" font-size="8.05" font-weight="700" text-anchor="end">T2 N0</text>
+<rect x="321.000" y="81.000" width="45.000" height="14.000" fill="#347c84"/>
+<text x="343" y="91" fill="#ffffff" font-size="8.15" font-weight="700" text-anchor="middle">7</text>
+<rect x="367.000" y="81.000" width="45.000" height="14.000" fill="#eff4f7"/>
+<text x="389" y="91" fill="#142942" font-size="8.15" font-weight="400" text-anchor="middle">0</text>
+<rect x="413.000" y="81.000" width="45.000" height="14.000" fill="#cfe4e4"/>
+<text x="435" y="91" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">1</text>
+<rect x="459.000" y="81.000" width="45.000" height="14.000" fill="#cfe4e4"/>
+<text x="481" y="91" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">1</text>
+<text x="315" y="106" fill="#142942" font-size="8.05" font-weight="700" text-anchor="end">T2 N1</text>
+<rect x="321.000" y="96.000" width="45.000" height="14.000" fill="#cfe4e4"/>
+<text x="343" y="106" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">1</text>
+<rect x="367.000" y="96.000" width="45.000" height="14.000" fill="#eff4f7"/>
+<text x="389" y="106" fill="#142942" font-size="8.15" font-weight="400" text-anchor="middle">0</text>
+<rect x="413.000" y="96.000" width="45.000" height="14.000" fill="#cfe4e4"/>
+<text x="435" y="106" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">1</text>
+<rect x="459.000" y="96.000" width="45.000" height="14.000" fill="#b5d3d4"/>
+<text x="481" y="106" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">2</text>
+<text x="315" y="121" fill="#142942" font-size="8.05" font-weight="700" text-anchor="end">T3 N0</text>
+<rect x="321.000" y="111.000" width="45.000" height="14.000" fill="#4e8e94"/>
+<text x="343" y="121" fill="#ffffff" font-size="8.15" font-weight="700" text-anchor="middle">6</text>
+<rect x="367.000" y="111.000" width="45.000" height="14.000" fill="#b5d3d4"/>
+<text x="389" y="121" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">2</text>
+<rect x="413.000" y="111.000" width="45.000" height="14.000" fill="#81b0b4"/>
+<text x="435" y="121" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">4</text>
+<rect x="459.000" y="111.000" width="45.000" height="14.000" fill="#005a64"/>
+<text x="481" y="121" fill="#ffffff" font-size="8.15" font-weight="700" text-anchor="middle">9</text>
+<text x="315" y="136" fill="#142942" font-size="8.05" font-weight="700" text-anchor="end">T3 N1</text>
+<rect x="321.000" y="126.000" width="45.000" height="14.000" fill="#689fa4"/>
+<text x="343" y="136" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">5</text>
+<rect x="367.000" y="126.000" width="45.000" height="14.000" fill="#b5d3d4"/>
+<text x="389" y="136" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">2</text>
+<rect x="413.000" y="126.000" width="45.000" height="14.000" fill="#b5d3d4"/>
+<text x="435" y="136" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">2</text>
+<rect x="459.000" y="126.000" width="45.000" height="14.000" fill="#cfe4e4"/>
+<text x="481" y="136" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">1</text>
+<text x="315" y="151" fill="#142942" font-size="8.05" font-weight="700" text-anchor="end">T3 N2</text>
+<rect x="321.000" y="141.000" width="45.000" height="14.000" fill="#347c84"/>
+<text x="343" y="151" fill="#ffffff" font-size="8.15" font-weight="700" text-anchor="middle">7</text>
+<rect x="367.000" y="141.000" width="45.000" height="14.000" fill="#eff4f7"/>
+<text x="389" y="151" fill="#142942" font-size="8.15" font-weight="400" text-anchor="middle">0</text>
+<rect x="413.000" y="141.000" width="45.000" height="14.000" fill="#9bc1c4"/>
+<text x="435" y="151" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">3</text>
+<rect x="459.000" y="141.000" width="45.000" height="14.000" fill="#eff4f7"/>
+<text x="481" y="151" fill="#142942" font-size="8.15" font-weight="400" text-anchor="middle">0</text>
+<text x="315" y="166" fill="#142942" font-size="8.05" font-weight="700" text-anchor="end">T3 N3</text>
+<rect x="321.000" y="156.000" width="45.000" height="14.000" fill="#347c84"/>
+<text x="343" y="166" fill="#ffffff" font-size="8.15" font-weight="700" text-anchor="middle">7</text>
+<rect x="367.000" y="156.000" width="45.000" height="14.000" fill="#b5d3d4"/>
+<text x="389" y="166" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">2</text>
+<rect x="413.000" y="156.000" width="45.000" height="14.000" fill="#81b0b4"/>
+<text x="435" y="166" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">4</text>
+<rect x="459.000" y="156.000" width="45.000" height="14.000" fill="#689fa4"/>
+<text x="481" y="166" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">5</text>
+<text x="315" y="181" fill="#142942" font-size="8.05" font-weight="700" text-anchor="end">T4 N0</text>
+<rect x="321.000" y="171.000" width="45.000" height="14.000" fill="#cfe4e4"/>
+<text x="343" y="181" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">1</text>
+<rect x="367.000" y="171.000" width="45.000" height="14.000" fill="#eff4f7"/>
+<text x="389" y="181" fill="#142942" font-size="8.15" font-weight="400" text-anchor="middle">0</text>
+<rect x="413.000" y="171.000" width="45.000" height="14.000" fill="#b5d3d4"/>
+<text x="435" y="181" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">2</text>
+<rect x="459.000" y="171.000" width="45.000" height="14.000" fill="#b5d3d4"/>
+<text x="481" y="181" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">2</text>
+<text x="315" y="196" fill="#142942" font-size="8.05" font-weight="700" text-anchor="end">T4 N1</text>
+<rect x="321.000" y="186.000" width="45.000" height="14.000" fill="#81b0b4"/>
+<text x="343" y="196" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">4</text>
+<rect x="367.000" y="186.000" width="45.000" height="14.000" fill="#cfe4e4"/>
+<text x="389" y="196" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">1</text>
+<rect x="413.000" y="186.000" width="45.000" height="14.000" fill="#cfe4e4"/>
+<text x="435" y="196" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">1</text>
+<rect x="459.000" y="186.000" width="45.000" height="14.000" fill="#b5d3d4"/>
+<text x="481" y="196" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">2</text>
+<text x="315" y="211" fill="#142942" font-size="8.05" font-weight="700" text-anchor="end">T4 N2</text>
+<rect x="321.000" y="201.000" width="45.000" height="14.000" fill="#b5d3d4"/>
+<text x="343" y="211" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">2</text>
+<rect x="367.000" y="201.000" width="45.000" height="14.000" fill="#b5d3d4"/>
+<text x="389" y="211" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">2</text>
+<rect x="413.000" y="201.000" width="45.000" height="14.000" fill="#9bc1c4"/>
+<text x="435" y="211" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">3</text>
+<rect x="459.000" y="201.000" width="45.000" height="14.000" fill="#b5d3d4"/>
+<text x="481" y="211" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">2</text>
+<text x="315" y="226" fill="#142942" font-size="8.05" font-weight="700" text-anchor="end">T4 N3</text>
+<rect x="321.000" y="216.000" width="45.000" height="14.000" fill="#689fa4"/>
+<text x="343" y="226" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">5</text>
+<rect x="367.000" y="216.000" width="45.000" height="14.000" fill="#cfe4e4"/>
+<text x="389" y="226" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">1</text>
+<rect x="413.000" y="216.000" width="45.000" height="14.000" fill="#cfe4e4"/>
+<text x="435" y="226" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">1</text>
+<rect x="459.000" y="216.000" width="45.000" height="14.000" fill="#cfe4e4"/>
+<text x="481" y="226" fill="#142942" font-size="8.15" font-weight="700" text-anchor="middle">1</text>
+<text x="280" y="246" fill="#007e74" font-size="8.35" font-weight="700" text-anchor="start">Different subtypes in 418 of 601 pairs</text>
+<text x="280" y="259" fill="#465e71" font-size="8" font-weight="400" text-anchor="start">Pairs share T and N categories and may reuse cases.</text>
+</svg>

@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174mm" height="135.854mm" viewBox="0 0 520 406" font-family="Arial, sans-serif" stroke-linejoin="round">
+<rect x="0.000" y="0.000" width="520.000" height="406.000" fill="#ffffff"/>
+<text x="8" y="16" fill="#142942" font-size="10.7" font-weight="700" text-anchor="start">a</text>
+<text x="22" y="16" fill="#142942" font-size="9.7" font-weight="700" text-anchor="start">Development cohort</text>
+<text x="512" y="16" fill="#304d78" font-size="8.6" font-weight="700" text-anchor="end">SEER 2010–2019   ·   11,639 patients</text>
+<text x="9" y="35" fill="#142942" font-size="8.3" font-weight="700" text-anchor="start">1,095-day status</text>
+<rect x="106.000" y="24.000" width="164.182" height="16.000" fill="#304d78"/>
+<text x="188.0912449523155" y="35.5" fill="#ffffff" font-size="8.6" font-weight="700" text-anchor="middle">Died   4,730</text>
+<rect x="270.182" y="24.000" width="231.799" height="16.000" fill="#007e74"/>
+<text x="386.0821376406908" y="35.5" fill="#ffffff" font-size="8.6" font-weight="700" text-anchor="middle">Alive   6,678</text>
+<rect x="501.982" y="24.000" width="8.018" height="16.000" fill="#8da4b6"/>
+<text x="511" y="53" fill="#465e71" font-size="8.1" font-weight="400" text-anchor="end">231 censored before day 1,095</text>
+<path d="M7.000 62.000 L513.000 62.000 " fill="none" stroke="#d8e2ea" stroke-width="0.8"/>
+<text x="8" y="78" fill="#142942" font-size="10.7" font-weight="700" text-anchor="start">b</text>
+<text x="22" y="78" fill="#142942" font-size="9.7" font-weight="700" text-anchor="start">Nested cross-validation</text>
+<circle cx="312.000" cy="75.300" r="2.6" stroke="#0067ac" stroke-width=".95" fill="#0067ac"/>
+<text x="319" y="78" fill="#142942" font-size="8.1" font-weight="700" text-anchor="start">Training</text>
+<path d="M383.400 72.700 L388.600 72.700 L388.600 77.900 L383.400 77.900 Z" fill="#6943af" stroke="#6943af" stroke-width="0.9"/>
+<text x="393" y="78" fill="#142942" font-size="8.1" font-weight="700" text-anchor="start">Held out</text>
+<text x="9" y="97" fill="#465e71" font-size="8.2" font-weight="700" text-anchor="start">Outer fold</text>
+<text x="177" y="97" fill="#142942" font-size="8.25" font-weight="700" text-anchor="middle">Development partitions</text>
+<text x="354" y="97" fill="#465e71" font-size="8" font-weight="700" text-anchor="end">Training n</text>
+<text x="431" y="97" fill="#465e71" font-size="8" font-weight="700" text-anchor="end">Held-out n</text>
+<text x="510" y="97" fill="#465e71" font-size="8" font-weight="700" text-anchor="end">Deaths¹</text>
+<text x="29" y="115" fill="#142942" font-size="8.4" font-weight="700" text-anchor="middle">1</text>
+<rect x="63.000" y="106.000" width="44.365" height="12.000" fill="#6943af"/>
+<text x="85.0" y="114.8" fill="#ffffff" font-size="8" font-weight="700" text-anchor="middle">Test</text>
+<rect x="108.765" y="106.000" width="44.542" height="12.000" fill="#bfdeef"/>
+<rect x="154.706" y="106.000" width="44.384" height="12.000" fill="#bfdeef"/>
+<rect x="200.491" y="106.000" width="44.345" height="12.000" fill="#bfdeef"/>
+<rect x="246.235" y="106.000" width="44.365" height="12.000" fill="#bfdeef"/>
+<text x="354" y="115" fill="#0067ac" font-size="8.45" font-weight="700" text-anchor="end">9,313</text>
+<text x="431" y="115" fill="#6943af" font-size="8.45" font-weight="700" text-anchor="end">2,326</text>
+<text x="510" y="115" fill="#142942" font-size="8.45" font-weight="700" text-anchor="end">945</text>
+<text x="29" y="132" fill="#142942" font-size="8.4" font-weight="700" text-anchor="middle">2</text>
+<rect x="63.000" y="123.000" width="44.365" height="12.000" fill="#bfdeef"/>
+<rect x="108.765" y="123.000" width="44.542" height="12.000" fill="#6943af"/>
+<text x="130.76458458630466" y="131.8" fill="#ffffff" font-size="8" font-weight="700" text-anchor="middle">Test</text>
+<rect x="154.706" y="123.000" width="44.384" height="12.000" fill="#bfdeef"/>
+<rect x="200.491" y="123.000" width="44.345" height="12.000" fill="#bfdeef"/>
+<rect x="246.235" y="123.000" width="44.365" height="12.000" fill="#bfdeef"/>
+<text x="354" y="132" fill="#0067ac" font-size="8.45" font-weight="700" text-anchor="end">9,304</text>
+<text x="431" y="132" fill="#6943af" font-size="8.45" font-weight="700" text-anchor="end">2,335</text>
+<text x="510" y="132" fill="#142942" font-size="8.45" font-weight="700" text-anchor="end">948</text>
+<text x="29" y="149" fill="#142942" font-size="8.4" font-weight="700" text-anchor="middle">3</text>
+<rect x="63.000" y="140.000" width="44.365" height="12.000" fill="#bfdeef"/>
+<rect x="108.765" y="140.000" width="44.542" height="12.000" fill="#bfdeef"/>
+<rect x="154.706" y="140.000" width="44.384" height="12.000" fill="#6943af"/>
+<text x="176.70624624108598" y="148.8" fill="#ffffff" font-size="8" font-weight="700" text-anchor="middle">Test</text>
+<rect x="200.491" y="140.000" width="44.345" height="12.000" fill="#bfdeef"/>
+<rect x="246.235" y="140.000" width="44.365" height="12.000" fill="#bfdeef"/>
+<text x="354" y="149" fill="#0067ac" font-size="8.45" font-weight="700" text-anchor="end">9,312</text>
+<text x="431" y="149" fill="#6943af" font-size="8.45" font-weight="700" text-anchor="end">2,327</text>
+<text x="510" y="149" fill="#142942" font-size="8.45" font-weight="700" text-anchor="end">946</text>
+<text x="29" y="166" fill="#142942" font-size="8.4" font-weight="700" text-anchor="middle">4</text>
+<rect x="63.000" y="157.000" width="44.365" height="12.000" fill="#bfdeef"/>
+<rect x="108.765" y="157.000" width="44.542" height="12.000" fill="#bfdeef"/>
+<rect x="154.706" y="157.000" width="44.384" height="12.000" fill="#bfdeef"/>
+<rect x="200.491" y="157.000" width="44.345" height="12.000" fill="#6943af"/>
+<text x="222.4905060572214" y="165.8" fill="#ffffff" font-size="8" font-weight="700" text-anchor="middle">Test</text>
+<rect x="246.235" y="157.000" width="44.365" height="12.000" fill="#bfdeef"/>
+<text x="354" y="166" fill="#0067ac" font-size="8.45" font-weight="700" text-anchor="end">9,314</text>
+<text x="431" y="166" fill="#6943af" font-size="8.45" font-weight="700" text-anchor="end">2,325</text>
+<text x="510" y="166" fill="#142942" font-size="8.45" font-weight="700" text-anchor="end">945</text>
+<text x="29" y="183" fill="#142942" font-size="8.4" font-weight="700" text-anchor="middle">5</text>
+<rect x="63.000" y="174.000" width="44.365" height="12.000" fill="#bfdeef"/>
+<rect x="108.765" y="174.000" width="44.542" height="12.000" fill="#bfdeef"/>
+<rect x="154.706" y="174.000" width="44.384" height="12.000" fill="#bfdeef"/>
+<rect x="200.491" y="174.000" width="44.345" height="12.000" fill="#bfdeef"/>
+<rect x="246.235" y="174.000" width="44.365" height="12.000" fill="#6943af"/>
+<text x="268.23541541369536" y="182.8" fill="#ffffff" font-size="8" font-weight="700" text-anchor="middle">Test</text>
+<text x="354" y="183" fill="#0067ac" font-size="8.45" font-weight="700" text-anchor="end">9,313</text>
+<text x="431" y="183" fill="#6943af" font-size="8.45" font-weight="700" text-anchor="end">2,326</text>
+<text x="510" y="183" fill="#142942" font-size="8.45" font-weight="700" text-anchor="end">946</text>
+<text x="9" y="201" fill="#142942" font-size="8.5" font-weight="400" text-anchor="start">Five inner folds per training set selected among 101 configurations. Each patient was held out once.</text>
+<text x="9" y="215" fill="#465e71" font-size="8" font-weight="400" text-anchor="start">¹ Deaths by day 1,095 in the held-out fold. Only training data informed fitting and score conversion.</text>
+<path d="M7.000 226.000 L513.000 226.000 " fill="none" stroke="#d8e2ea" stroke-width="0.8"/>
+<text x="8" y="242" fill="#142942" font-size="10.7" font-weight="700" text-anchor="start">c</text>
+<text x="22" y="242" fill="#142942" font-size="9.7" font-weight="700" text-anchor="start">Final selection and model lock</text>
+<text x="10" y="262" fill="#304d78" font-size="9.2" font-weight="700" text-anchor="start">Fivefold predictions</text>
+<text x="10" y="277" fill="#465e71" font-size="8.5" font-weight="400" text-anchor="start">Development data only</text>
+<path d="M143.000 263.000 L183.000 263.000 " fill="none" stroke="#465e71" stroke-width="1"/>
+<path d="M178.000 260.000 L183.000 263.000 L178.000 266.000 " fill="none" stroke="#465e71" stroke-width="1"/>
+<text x="196" y="262" fill="#0067ac" font-size="9.2" font-weight="700" text-anchor="start">Lowest mean Brier score</text>
+<text x="196" y="277" fill="#465e71" font-size="8.5" font-weight="400" text-anchor="start">Gradient boosting selected</text>
+<path d="M329.000 263.000 L369.000 263.000 " fill="none" stroke="#465e71" stroke-width="1"/>
+<path d="M364.000 260.000 L369.000 263.000 L364.000 266.000 " fill="none" stroke="#465e71" stroke-width="1"/>
+<text x="385" y="262" fill="#007e74" font-size="9.2" font-weight="700" text-anchor="start">Refit and lock</text>
+<text x="385" y="277" fill="#465e71" font-size="8.5" font-weight="400" text-anchor="start">All 11,639 patients</text>
+<path d="M7.000 291.000 L513.000 291.000 " fill="none" stroke="#d8e2ea" stroke-width="0.8"/>
+<text x="8" y="308" fill="#142942" font-size="10.7" font-weight="700" text-anchor="start">d</text>
+<text x="22" y="308" fill="#142942" font-size="9.7" font-weight="700" text-anchor="start">Evaluation with fixed predictions</text>
+<text x="510" y="308" fill="#465e71" font-size="8.7" font-weight="700" text-anchor="end">No recalibration</text>
+<text x="9" y="328" fill="#0067ac" font-size="8.8" font-weight="700" text-anchor="start">SEER 2020   ·   Primary</text>
+<text x="250" y="328" fill="#142942" font-size="8.6" font-weight="700" text-anchor="end">n = 942</text>
+<rect x="9.000" y="335.000" width="88.776" height="14.000" fill="#304d78"/>
+<rect x="97.776" y="335.000" width="142.758" height="14.000" fill="#007e74"/>
+<rect x="240.534" y="335.000" width="9.466" height="14.000" fill="#8da4b6"/>
+<text x="9" y="364" fill="#465e71" font-size="8.2" font-weight="400" text-anchor="start">Died</text>
+<text x="9" y="377" fill="#142942" font-size="9" font-weight="700" text-anchor="start">347</text>
+<text x="85" y="364" fill="#465e71" font-size="8.2" font-weight="400" text-anchor="start">Alive</text>
+<text x="85" y="377" fill="#142942" font-size="9" font-weight="700" text-anchor="start">558</text>
+<text x="161" y="364" fill="#465e71" font-size="8.2" font-weight="400" text-anchor="start">Censored</text>
+<text x="161" y="377" fill="#142942" font-size="9" font-weight="700" text-anchor="start">37</text>
+<text x="268" y="328" fill="#6943af" font-size="8.8" font-weight="700" text-anchor="start">TCGA-STAD   ·   Exploratory</text>
+<text x="509" y="328" fill="#142942" font-size="8.6" font-weight="700" text-anchor="end">n = 107</text>
+<rect x="268.000" y="335.000" width="85.589" height="14.000" fill="#304d78"/>
+<rect x="353.589" y="335.000" width="20.271" height="14.000" fill="#007e74"/>
+<rect x="373.860" y="335.000" width="135.140" height="14.000" fill="#8da4b6"/>
+<text x="268" y="364" fill="#465e71" font-size="8.2" font-weight="400" text-anchor="start">Died</text>
+<text x="268" y="377" fill="#142942" font-size="9" font-weight="700" text-anchor="start">38</text>
+<text x="344" y="364" fill="#465e71" font-size="8.2" font-weight="400" text-anchor="start">Alive</text>
+<text x="344" y="377" fill="#142942" font-size="9" font-weight="700" text-anchor="start">9</text>
+<text x="420" y="364" fill="#465e71" font-size="8.2" font-weight="400" text-anchor="start">Censored</text>
+<text x="420" y="377" fill="#142942" font-size="9" font-weight="700" text-anchor="start">60</text>
+<path d="M259.000 320.000 L259.000 378.000 " fill="none" stroke="#d8e2ea" stroke-width="0.62"/>
+<text x="9" y="397" fill="#465e71" font-size="8" font-weight="400" text-anchor="start">Status is classified at day 1,095. In TCGA, 10 patients were at risk immediately before that day and one died on it.</text>
+</svg>

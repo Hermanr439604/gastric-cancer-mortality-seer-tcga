@@ -1,0 +1,5 @@
+cohort,tn_complete,n,age_median,female,t_unmapped_only,n_unmapped_only,both_unmapped,death_by_day_1095,censor_before_day_1095,known_event_free_day_1095
+development,True,11639,68,5018,0,0,0,4730,231,6678
+development,False,570,66.0,,,,,,,
+temporal_validation,True,942,67.0,416,0,0,0,347,37,558
+temporal_validation,False,29,68,,,,,,,
